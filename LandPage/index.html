@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaPro - Aprenda Idiomas com Flexibilidade</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cabeçalho fixo -->
+    <header class="fixed-header">
+        <div class="container">
+            <img src="./img/bandeira-dos-estados-unidos.webp" alt="LinguaPro Logo" class="header-logo">
+            <h1 class="header-title">LinguaPro</h1>
+            <nav class="quick-menu">
+                <a href="#" class="menu-link" data-modal="login-modal">Login</a>
+                <a href="#" class="menu-link" data-modal="reviews-modal">Mais Avaliações</a>
+                <a href="#" class="menu-link" data-modal="about-modal">Sobre Nós</a>
+            </nav>
+        </div>
+    </header>
+
+    <header class="hero-section">
+        <div class="container">
+            <h1>Domine Idiomas com o LinguaPro</h1>
+            <p class="subheadline">Escolha seu curso e plano para aprender Inglês, Espanhol, Francês ou Alemão no seu ritmo.</p>
+            <a href="#call-to-action" class="cta-button">Comece Sua Jornada Agora</a>
+        </div>
+    </header>
+
+    <section id="benefits-section" class="benefits-section">
+        <div class="container">
+            <h2>Por Que Escolher o LinguaPro?</h2>
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <img src="./img/download (3).jpg" alt="Aprendizado Fluente">
+                    <h3>Fluência Rápida</h3>
+                    <p>Metodologia prática que acelera seu aprendizado para falar com confiança.</p>
+                </div>
+                <div class="benefit">
+                    <img src="./img/075890f5f056269213b60f7886a3969f.jpg" alt="Flexibilidade">
+                    <h3>Estude no Seu Ritmo</h3>
+                    <p>Aulas online disponíveis 24/7, perfeitas para sua rotina.</p>
+                </div>
+                <div class="benefit">
+                    <img src="./img/939f1c7037f0d49dc4f79e722ff5ffa9.jpg" alt="Professores Qualificados">
+                    <h3>Professores de Elite</h3>
+                    <p>Aprenda com instrutores experientes, com formação acadêmica no plano Premium.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works-section" class="how-it-works-section">
+        <div class="container">
+            <h2>Como Funciona o LinguaPro</h2>
+            <ol class="steps">
+                <li>
+                    <h3>Escolha Seus Cursos</h3>
+                    <p>Selecione os idiomas e o plano (Básico ou Premium) para cada curso.</p>
+                </li>
+                <li>
+                    <h3>Acesse as Aulas</h3>
+                    <p>Participe de aulas interativas com vídeos, exercícios e prática de conversação.</p>
+                </li>
+                <li>
+                    <h3>Fale com Confiança</h3>
+                    <p>Aplique seus conhecimentos em situações reais e alcance a fluência.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="social-proof-section" class="social-proof-section">
+        <div class="container">
+            <h2>O Que Nossos Alunos Estão Dizendo</h2>
+            <div class="testimonials">
+                <div class="testimonial">
+                    <p>"O plano Premium de Inglês me deu acesso a professores incríveis e aulas super interativas!"</p>
+                    <cite>- Ana Silva</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Aprender Francês no plano Premium foi um divisor de águas. Muito material e flexibilidade!"</p>
+                    <cite>- Carlos Mendes</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features-section" class="features-section">
+        <div class="container">
+            <h2>Recursos que Fazem a Diferença</h2>
+            <ul class="features-list">
+                <li>Aulas Interativas: Vídeos e exercícios práticos, com maior profundidade no plano Premium.</li>
+                <li>Prática de Conversação: Sessões ao vivo com falantes nativos, mais frequentes no Premium.</li>
+                <li>Material Personalizado: Conteúdo adaptado ao seu nível, com mais recursos no Premium.</li>
+                <li>Acesso Multiplataforma: Estude no celular, tablet ou computador, 24/7.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="pricing-section" class="pricing-section">
+        <div class="container">
+            <h2>Escolha Seus Cursos e Planos</h2>
+            <div class="pricing-options">
+                <div class="pricing-plan">
+                    <h3>Curso de Inglês</h3>
+                    <div class="plan-options">
+                        <div class="plan-option basic" data-course="ingles">
+                            <h4>Plano Básico - R$99/mês</h4>
+                            <ul>
+                                <li>Aulas gravadas com professores qualificados</li>
+                                <li>Material de estudo essencial</li>
+                                <li>2 horas de prática ao vivo por semana</li>
+                            </ul>
+                            <a href="#call-to-action" class="cta-button" data-course="ingles" data-plan="basico">Escolher Básico</a>
+                            <button class="upgrade-button" data-course="ingles">Melhorar para Premium</button>
+                        </div>
+                        <div class="plan-option premium hidden" data-course="ingles">
+                            <h4>Plano Premium - R$149/mês</h4>
+                            <ul>
+                                <li>Professores formados e falantes nativos</li>
+                                <li>Aulas mais interativas e robustas</li>
+                                <li>4 horas de prática ao vivo por semana</li>
+                                <li>Material de estudo avançado e ilimitado</li>
+                            </ul>
+                            <a href="#call-to-action" class="cta-button" data-course="ingles" data-plan="premium">Escolher Premium</a>
+                            <button class="back-button" data-course="ingles">Voltar ao Básico</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-plan">
+                    <h3>Curso de Espanhol</h3>
+                    <div class="plan-options">
+                        <div class="plan-option basic" data-course="espanhol">
+                            <h4>Plano Básico - R$99/mês</h4>
+                            <ul>
+                                <li>Aulas gravadas com professores qualificados</li>
+                                <li>Material de estudo essencial</li>
+                                <li>2 horas de prática ao vivo por semana</li>
+                            </ul>
+                            <a href="#call-to-action" class="cta-button" data-course="espanhol" data-plan="basico">Escolher Básico</a>
+                            <button class="upgrade-button" data-course="espanhol">Melhorar para Premium</button>
+                        </div>
+                        <div class="plan-option premium hidden" data-course="espanhol">
+                            <h4>Plano Premium - R$149/mês</h4>
+                            <ul>
+                                <li>Professores formados e falantes nativos</li>
+                                <li>Aulas mais interativas e robustas</li>
+                                <li>4 horas de prática ao vivo por semana</li>
+                                <li>Material de estudo avançado e ilimitado</li>
+                            </ul>
+                            <a href="#call-to-action" class="cta-button" data-course="espanhol" data-plan="premium">Escolher Premium</a>
+                            <button class="back-button" data-course="espanhol">Voltar ao Básico</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-plan">
+                    <h3>Curso de Francês</h3>
+                    <div class="plan-options">
+                        <div class="plan-option basic" data-course="frances">
+                            <h4>Plano Básico - R$99/mês</h4>
+                            <ul>
+                                <li>Aulas gravadas com professores qualificados</li>
+                                <li>Material de estudo essencial</li>
+                                <li>2 horas de prática ao vivo por semana</li>
+                            </ul>
+                            <a href="#call-to-action" class="cta-button" data-course="frances" data-plan="basico">Escolher Básico</a>
+                            <button class="upgrade-button" data-course="frances">Melhorar para Premium</button>
+                        </div>
+                        <div class="plan-option premium hidden" data-course="frances">
+                            <h4>Plano Premium - R$149/mês</h4>
+                            <ul>
+                                <li>Professores formados e falantes nativos</li>
+                                <li>Aulas mais interativas e robustas</li>
+                                <li>4 horas de prática ao vivo por semana</li>
+                                <li>Material de estudo avançado e ilimitado</li>
+                            </ul>
+                            <a href="#call-to-action" class="cta-button" data-course="frances" data-plan="premium">Escolher Premium</a>
+                            <button class="back-button" data-course="frances">Voltar ao Básico</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-plan">
+                    <h3>Curso de Alemão</h3>
+                    <div class="plan-options">
+                        <div class="plan-option basic" data-course="alemao">
+                            <h4>Plano Básico - R$99/mês</h4>
+                            <ul>
+                                <li>Aulas gravadas com professores qualificados</li>
+                                <li>Material de estudo essencial</li>
+                                <li>2 horas de prática ao vivo por semana</li>
+                            </ul>
+                            <a href="#call-to-action" class="cta-button" data-course="alemao" data-plan="basico">Escolher Básico</a>
+                            <button class="upgrade-button" data-course="alemao">Melhorar para Premium</button>
+                        </div>
+                        <div class="plan-option premium hidden" data-course="alemao">
+                            <h4>Plano Premium - R$149/mês</h4>
+                            <ul>
+                                <li>Professores formados e falantes nativos</li>
+                                <li>Aulas mais interativas e robustas</li>
+                                <li>4 horas de prática ao vivo por semana</li>
+                                <li>Material de estudo avançado e ilimitado</li>
+                            </ul>
+                            <a href="#call-to-action" class="cta-button" data-course="alemao" data-plan="premium">Escolher Premium</a>
+                            <button class="back-button" data-course="alemao">Voltar ao Básico</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="call-to-action" class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <h2>Pronto para Falar Novos Idiomas?</h2>
+                <p>Junte-se ao LinguaPro e personalize sua jornada de aprendizado!</p>
+                <form class="lead-form">
+                    <input type="text" id="first-name" placeholder="Nome" required>
+                    <input type="text" id="last-name" placeholder="Sobrenome" required>
+                    <input type="email" id="email" placeholder="Seu melhor e-mail" required>
+                    <button type="submit" class="cta-button">Matricule-se Agora!</button>
+                </form>
+                <p class="guarantee">Garantia de satisfação de 30 dias ou seu dinheiro de volta.</p>
+            </div>
+            <div class="cta-image">
+                <img src="./img/76c49a28a4acecb0ca79cc173a185510.jpg" alt="Aprendizado de Idiomas" class="cta-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para seleção de curso -->
+    <div id="course-selection-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Escolha Seu Curso e Plano</h2>
+            <form id="course-selection-form">
+                <label for="course-select">Curso:</label>
+                <select id="course-select" name="course">
+                    <option value="ingles">Inglês</option>
+                    <option value="espanhol">Espanhol</option>
+                    <option value="frances">Francês</option>
+                    <option value="alemao">Alemão</option>
+                </select>
+                <label for="plan-select">Plano:</label>
+                <select id="plan-select" name="plan">
+                    <option value="basico">Básico - R$99/mês</option>
+                    <option value="premium">Premium - R$149/mês</option>
+                </select>
+                <button type="submit" class="cta-button">Adicionar ao Carrinho</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal para carrinho de compras -->
+    <div id="cart-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Seu Carrinho</h2>
+            <div id="cart-content">
+            </div>
+            <button id="finalize-purchase" class="cta-button">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- Modal para mensagem de confirmação -->
+    <div id="confirmation-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Assinatura Confirmada!</h2>
+            <p id="confirmation-message"></p>
+            <button class="cta-button close-confirmation">Fechar</button>
+        </div>
+    </div>
+
+    <!-- Modal para Login -->
+    <div id="login-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Login</h2>
+            <form id="login-form">
+                <label for="login-email">E-mail:</label>
+                <input type="email" id="login-email" placeholder="Seu e-mail" required>
+                <label for="login-password">Senha:</label>
+                <input type="password" id="login-password" placeholder="Sua senha" required>
+                <button type="submit" class="cta-button">Entrar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal para Mais Avaliações -->
+    <div id="reviews-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Mais Avaliações</h2>
+            <div class="testimonials">
+                <div class="testimonial">
+                    <p>"O curso de Inglês Básico é perfeito para quem está começando. Aulas claras e objetivas!"</p>
+                    <cite>- Mariana Costa</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Aprendi Espanhol no plano Premium e consegui conversar fluentemente em apenas 6 meses!"</p>
+                    <cite>- João Pereira</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"As aulas de Francês são incríveis, especialmente as sessões ao vivo com professores nativos."</p>
+                    <cite>- Luiza Almeida</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"O curso de Alemão me surpreendeu pela qualidade do material e flexibilidade de horários."</p>
+                    <cite>- Rafael Souza</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Com o LinguaPro, consegui melhorar meu Inglês para o trabalho em tempo recorde!"</p>
+                    <cite>- Fernanda Lima</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"As aulas interativas de Espanhol são divertidas e muito práticas. Recomendo!"</p>
+                    <cite>- Pedro Santos</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"O plano Premium de Francês oferece um suporte incrível dos professores. Vale cada centavo!"</p>
+                    <cite>- Clara Oliveira</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Aprender Alemão parecia difícil, mas o LinguaPro tornou tudo mais fácil e acessível."</p>
+                    <cite>- Gustavo Mendes</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"O material personalizado do curso de Inglês me ajudou a focar no que eu precisava."</p>
+                    <cite>- Beatriz Rocha</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"As sessões ao vivo do plano Premium são o diferencial. Aprendi a falar Espanhol com confiança!"</p>
+                    <cite>- Thiago Ferreira</cite>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para Sobre Nós -->
+    <div id="about-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Sobre Nós</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>A LinguaPro foi fundada em 2018 com a missão de tornar o aprendizado de idiomas acessível e eficaz para todos. Tudo começou com um pequeno grupo de professores apaixonados por ensinar Inglês, que queriam criar uma plataforma online que combinasse flexibilidade com qualidade. Ao longo dos anos, expandimos nossa oferta para incluir Espanhol, Francês e Alemão, sempre focando em métodos práticos e interativos.</p>
+                    <p>Hoje, a LinguaPro é reconhecida por seus cursos personalizados e pela dedicação de nossa equipe de professores qualificados, muitos dos quais são falantes nativos. Com milhares de alunos em todo o mundo, continuamos a inovar, oferecendo aulas disponíveis 24/7 e materiais adaptados a diferentes níveis de aprendizado. Nossa trajetória é guiada pelo compromisso de ajudar cada aluno a alcançar a fluência e a confiança para se comunicar em novos idiomas!</p>
+                </div>
+                <div class="about-image">
+                    <img src="./img/8f79a46e9cff3940f4450207c36cd1c8.jpg" alt="História da LinguaPro" class="about-img">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 LinguaPro. Todos os direitos reservados.</p>
+            <nav>
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Serviço</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
